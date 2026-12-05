@@ -64,7 +64,7 @@ class FMILightningsPlugin(BaseGPSPlugin):
             "display_name": "FMI Lightnings Plugin",
             "description": ("Get lightning strike data from Finnish Meteorological Institute"),
             "icon": "fas fa-bolt",
-            "category": "custom",
+            "category": "osint",
             "min_poll_interval": 30,
             "hide_cot_type": True,
             "config_fields": [
